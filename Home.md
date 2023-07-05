@@ -16,7 +16,7 @@ The main goal of this project is to work collaboratively. Therefore, we divide w
 ## Important Links:
 <ul>
 <li>
-<a href="https://github.com/atique38/CardiacRecorder/wiki/Mock-up-Design" target="_blank">Mock Up Design</a>
+<a href="./wiki/Mock-up-Design.md" target="_blank">Mock Up Design</a>
 </li>
 <li>
 <a href="https://github.com/atique38/CardiacRecorder/wiki/Story-Board-Sequence" target="_blank">Story Board Sequence</a>
