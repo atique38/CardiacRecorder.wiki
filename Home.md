@@ -10,6 +10,27 @@
 <p>Our project is about building an Android app that keeps daily track of blood pressure and heart rate.
 The main goal of this project is to work collaboratively. Therefore, we divide work between us. Here is the task distribution that is followed to complete this project.</p>
 <ul>
-<li><a href="https://github.com/users/atique38/projects/1/views/1">Task Distribution</a></li>
+<li><a href="https://github.com/users/atique38/projects/1/views/1" target="blank">Task Distribution</a></li>
 </ul>
 
+## Important Links:
+<ul>
+<li>
+<a href="https://github.com/atique38/CardiacRecorder/wiki/Mock-up-Design" target="blank">Mock Up Design</a>
+</li>
+<li>
+<a href="https://github.com/atique38/CardiacRecorder/wiki/Story-Board-Sequence" target="blank">Story Board Sequence</a>
+</li>
+<li>
+<a href="https://github.com/atique38/CardiacRecorder/wiki/UI-Design" target="blank">UI Design</a>
+</li>
+<li>
+<a href="https://github.com/atique38/CardiacRecorder/wiki/UML-Design" target="blank">UML Design</a>
+</li>
+<li>
+<a href="https://youtu.be/um3BYj9ue2s" target="blank">UI, Unit, Travis CI Test</a>
+</li>
+<li>
+<a href="https://youtu.be/r6tioz0mHkY" target="blank">App Demonstration</a>
+</li>
+</ul>
