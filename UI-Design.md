@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td>
-<img src="https://github.com/atique38/CardiacRecorder/blob/master/Images/splash%20screen.jpeg" alt="splash screen" height="550px" width="270px"/>
+<img src="https://github.com/atique38/CardiacRecorder/blob/master/Images/splash%20screen.jpeg" alt="splash screen" height="500px" width="300px"/>
 </td>
 <td>
 <img src="https://github.com/atique38/CardiacRecorder/blob/master/Images/sign%20up.jpeg" alt="sign up" height="550px" width="270px"/>
