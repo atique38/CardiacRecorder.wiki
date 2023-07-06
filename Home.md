@@ -16,6 +16,9 @@ The main goal of this project is to work collaboratively. Therefore, we divide w
 ## Important Links:
 <ul>
 <li>
+<a href="https://github.com/atique38/CardiacRecorder#readme" target="_blank">Read Me file</a>
+</li>
+<li>
 <a href="https://github.com/atique38/CardiacRecorder/wiki/Mock-up-Design" target="_blank">Mock Up Design</a>
 </li>
 <li>
@@ -33,9 +36,7 @@ The main goal of this project is to work collaboratively. Therefore, we divide w
 <li>
 <a href="https://youtu.be/r6tioz0mHkY" target="_blank">App Demonstration</a>
 </li>
-<li>
-<a href="https://github.com/atique38/CardiacRecorder#readme" target="_blank">Read Me file</a>
-</li>
+
 <li>
 <a href="https://galib35.github.io/cardiac_recorder_javadoc/com/example/cardiacrecorder/package-summary.html" target="_blank">Javadoc</a>
 </li>
