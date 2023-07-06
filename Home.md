@@ -28,7 +28,7 @@ The main goal of this project is to work collaboratively. Therefore, we divide w
 <a href="https://github.com/atique38/CardiacRecorder/wiki/UML-Design" target="_blank">UML Design</a>
 </li>
 <li>
-<a href="https://youtu.be/um3BYj9ue2s" target="_blank">UI, Unit, Travis CI Test</a>
+<a href="https://youtu.be/UnQxLYMFEF8" target="_blank">UI, Unit, Travis CI Test</a>
 </li>
 <li>
 <a href="https://youtu.be/r6tioz0mHkY" target="_blank">App Demonstration</a>
